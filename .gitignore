@@ -1,0 +1,35 @@
+# Extension build files
+*.crx
+*.pem
+*.zip
+
+# API keys and sensitive config files
+.env
+.env.local
+.env.production
+config.json
+secrets.json
+
+# Node modules (if any are added later)
+node_modules/
+npm-debug.log*
+
+# IDE and editor files
+.vscode/settings.json
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp

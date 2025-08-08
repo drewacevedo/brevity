@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brevity</title>
+    <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Brevity</h1>
+            <div class="header-buttons">
+                <button id="historyBtn" class="header-btn" title="History">📋</button>
+                <button id="popoutBtn" class="header-btn" title="Pop Out">🔗</button>
+                <button id="settingsBtn" class="header-btn" title="Settings">⚙️</button>
+            </div>
+        </header>
+        
+        <div class="content">
+            <div id="loading" class="loading hidden">
+                <div class="spinner"></div>
+                <p>Summarizing content...</p>
+            </div>
+            
+            <div id="error" class="error hidden">
+                <p id="errorMessage"></p>
+                <button id="retryBtn">Retry</button>
+            </div>
+            
+            <div id="summary" class="summary hidden">
+                <h3>Summary:</h3>
+                <div id="summaryContent"></div>
+                <div class="summary-actions">
+                    <button id="saveToHistoryBtn" class="secondary-btn">Save to History</button>
+                </div>
+            </div>
+            
+            <div id="history" class="history hidden">
+                <div class="history-header">
+                    <h3>Summary History</h3>
+                    <button id="clearHistoryBtn" class="clear-btn">Clear All</button>
+                </div>
+                <div id="historyList" class="history-list"></div>
+                <div class="history-actions">
+                    <button id="backFromHistoryBtn" class="secondary-btn">Back</button>
+                </div>
+            </div>
+            
+            <div id="initial" class="initial">
+                <p>Click the button below to summarize the current page content.</p>
+                <button id="summarizeBtn" class="primary-btn">Summarize Page</button>
+            </div>
+        </div>
+        
+        <footer>
+            <button id="optionsBtn" class="secondary-btn">Settings</button>
+        </footer>
+    </div>
+    
+    <script src="popup.js"></script>
+</body>
+</html>
