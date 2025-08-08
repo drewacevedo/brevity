@@ -117,18 +117,29 @@ A powerful new way to summarize specific portions of text:
 ## Files Structure
 
 ```
-firefox-content-summarizer/
-├── manifest.json          # Extension configuration
-├── background.js          # Background script for API calls
-├── content.js            # Content script for page content extraction
-├── popup.html            # Extension popup interface
-├── popup.css             # Popup styling
-├── popup.js              # Popup functionality
-├── options.html          # Settings page
-├── options.css           # Settings page styling
-├── options.js            # Settings functionality
-├── icons/                # Extension icons (add your own)
-└── README.md             # This file
+brevity/
+├── README.md             # This file
+├── LICENSE               # MIT License
+├── manifest.json         # Extension configuration
+├── .gitignore           # Git ignore rules
+├── brevity.png          # Extension logo
+├── css/                 # Stylesheets
+│   ├── popup.css        # Popup styling
+│   └── options.css      # Settings page styling
+├── js/                  # JavaScript files
+│   ├── background.js    # Background script for API calls
+│   ├── content.js       # Content script for page content extraction
+│   ├── popup.js         # Popup functionality
+│   └── options.js       # Settings functionality
+├── html/                # HTML pages
+│   ├── popup.html       # Extension popup interface
+│   ├── options.html     # Settings page
+│   └── standalone.html  # Pop-out window page
+└── icons/               # Extension icons
+    ├── icon-16.png
+    ├── icon-32.png
+    ├── icon-48.png
+    └── icon-128.png
 ```
 
 ## How It Works

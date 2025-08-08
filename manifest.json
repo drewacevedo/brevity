@@ -13,19 +13,19 @@
   ],
 
   "background": {
-    "scripts": ["background.js"],
+    "scripts": ["js/background.js"],
     "persistent": false
   },
 
   "content_scripts": [
     {
       "matches": ["<all_urls>"],
-      "js": ["content.js"]
+      "js": ["js/content.js"]
     }
   ],
 
   "browser_action": {
-    "default_popup": "popup.html",
+    "default_popup": "html/popup.html",
     "default_title": "Brevity",
     "default_icon": {
       "16": "icons/icon-16.png",
@@ -36,7 +36,7 @@
   },
 
   "options_ui": {
-    "page": "options.html",
+    "page": "html/options.html",
     "open_in_tab": false
   },
 
@@ -48,8 +48,8 @@
   },
 
   "web_accessible_resources": [
-    "content.js",
-    "standalone.html"
+    "js/content.js",
+    "html/standalone.html"
   ],
 
   "browser_specific_settings": {

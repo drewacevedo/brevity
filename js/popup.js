@@ -293,7 +293,7 @@ document.addEventListener('DOMContentLoaded', function() {
         try {
             const currentWindow = await browser.windows.getCurrent();
             await browser.windows.create({
-                url: browser.runtime.getURL('standalone.html'),
+                url: browser.runtime.getURL('html/standalone.html'),
                 type: 'popup',
                 width: 500,
                 height: 600,
